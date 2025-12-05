@@ -1,0 +1,148 @@
+@import "tailwindcss";
+
+@layer base {
+  body {
+    @apply [scrollbar-color:_#cbd5el_transparent] dark:[scrollbar-color:_#334155_transparent];
+  }
+}
+
+@layer components {
+  .sidebar-group {
+    @apply flex w-full flex-col gap-y-2;
+  }
+  .sidebar-group-title {
+    @apply overflow-hidden text-ellipsis text-xs font-medium text-slate-600 dark:text-slate-400;
+  }
+  .sidebar-item {
+    @apply flex h-[40px] w-full flex-shrink-0 items-center gap-x-3   text-xs font-medium text-slate-900 transition-colors dark:text-slate-50 hover:bg-blue-50 dark:hover:bg-[#1c1c20];
+  }
+
+  /* Dark theme DatePicker popup styles */
+  .ant-picker-dropdown {
+    background-color: #18181b !important;
+    border: 1px solid #363638 !important;
+  }
+
+  .ant-picker-panel {
+    background-color: #18181b !important;
+    border: none !important;
+  }
+
+  .ant-picker-header {
+    background-color: #18181b !important;
+    border-bottom: 1px solid #363638 !important;
+  }
+
+  .ant-picker-header button {
+    color: #ffffff !important;
+  }
+
+  .ant-picker-header button:hover {
+    color: #1677ff !important;
+  }
+
+  .ant-picker-body {
+    background-color: #18181b !important;
+  }
+
+  .ant-picker-content th {
+    color: #ffffff !important;
+  }
+
+  .ant-picker-cell {
+    color: #ffffff !important;
+  }
+
+  .ant-picker-cell:hover .ant-picker-cell-inner {
+    background-color: #363638 !important;
+  }
+
+  .ant-picker-cell-selected .ant-picker-cell-inner {
+    background-color: #1677ff !important;
+    color: #ffffff !important;
+  }
+
+  .ant-picker-cell-selected {
+    color: #ffffff !important;
+  }
+
+  .ant-picker-cell-selected .ant-picker-cell-inner * {
+    color: #ffffff !important;
+  }
+
+  .ant-picker-cell-selected .ant-picker-cell-inner::before {
+    color: #ffffff !important;
+  }
+
+  /* More specific selector for selected date text */
+  .ant-picker-dropdown .ant-picker-cell-selected .ant-picker-cell-inner {
+    color: #ffffff !important;
+  }
+
+  .ant-picker-dropdown .ant-picker-cell-selected .ant-picker-cell-inner * {
+    color: #ffffff !important;
+  }
+
+  .ant-picker-cell-today .ant-picker-cell-inner {
+    border: 1px solid #1677ff !important;
+    color: #1677ff !important;
+  }
+
+  .ant-picker-cell-disabled .ant-picker-cell-inner {
+    color: #6b7280 !important;
+  }
+
+  /* Ensure all DatePicker text is white */
+  .ant-picker {
+    color: #ffffff !important;
+  }
+
+  .ant-picker input {
+    color: #ffffff !important;
+  }
+
+  .ant-picker-input input {
+    color: #ffffff !important;
+  }
+
+  .ant-picker-input input::placeholder {
+    color: #9ca3af !important;
+  }
+
+  /* AutoComplete dark theme styles */
+  .payment-terms-autocomplete .ant-select-selector {
+    background-color: #18181b !important;
+    border: 1px solid #363638 !important;
+    color: #ffffff !important;
+  }
+
+  .payment-terms-autocomplete .ant-select-selector:hover {
+    border-color: #1677ff !important;
+  }
+
+  .payment-terms-autocomplete .ant-select-selection-placeholder {
+    color: #7b7b7c !important;
+  }
+
+  .payment-terms-autocomplete .ant-select-selection-item {
+    color: #ffffff !important;
+  }
+
+  .ant-select-dropdown {
+    background-color: #18181b !important;
+    border: 1px solid #363638 !important;
+  }
+
+  .ant-select-item {
+    color: #ffffff !important;
+  }
+
+  .ant-select-item:hover {
+    background-color: #363638 !important;
+  }
+
+  .ant-select-item-option-selected {
+    background-color: #1677ff !important;
+    color: #ffffff !important;
+  }
+}

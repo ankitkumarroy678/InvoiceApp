@@ -1,0 +1,1 @@
+next add the delete req in Invocie Details using chatGpt.

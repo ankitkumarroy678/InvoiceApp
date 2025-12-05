@@ -1,0 +1,1 @@
+{"root":["./src/index.ts","./src/config/db.ts","./src/controllers/invoicecontrollers.ts","./src/controllers/usercontrollers.ts","./src/middleware/middleware.ts","./src/model/invoicemodel.ts","./src/model/zodmodel.ts","./src/route/invoiceroute.ts","./src/route/userroute.ts","./src/types/express.d.ts"],"version":"5.8.3"}
